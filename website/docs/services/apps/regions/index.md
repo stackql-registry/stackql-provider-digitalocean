@@ -9,7 +9,7 @@ keywords:
   - infrastructure-as-code
   - configuration-as-data
   - cloud inventory
-description: Query, deploy and manage digitalocean resources using SQL
+description: "Query, deploy and manage the regions resource in the digitalocean apps service using SQL"
 custom_edit_url: null
 image: /img/stackql-digitalocean-provider-featured-image.png
 ---
